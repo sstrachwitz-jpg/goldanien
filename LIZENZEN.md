@@ -1,4 +1,4 @@
-# Fremde Teile im Spiel
+# Fremde Teile in GOLDORIA
 
 Diese Teile gehören ihren Urhebern und stehen unter den folgenden Lizenzen. Alles andere: siehe README.
 

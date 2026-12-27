@@ -1,13 +1,33 @@
-# Goldanien City
+# GOLDORIA
 
-3D-Stadtspiel im Browser: arbeiten, bauen, fahren, fliegen und bis zum Minister aufsteigen.
-Auf Deutsch, Englisch und Französisch, für Tablet, Handy und Computer.
+**The open world life simulator.** *Drive. Build. Explore. Live.*
 
-Das ganze Spiel steckt verschlüsselt in der Datei `index.html`. Zum Spielen braucht man ein Passwort. Der Spielstand bleibt im eigenen Browser.
+3D-Spiel im Browser mit zwei Ländern, Goldanien und Silberland: arbeiten, bauen, fahren, fliegen, einen Verein oder ein Rennteam führen, Minister werden und zum Mond fliegen. Auf Deutsch, Englisch und Französisch, für iPad und Laptop.
+
+**Spielen:** https://sstrachwitz-jpg.github.io/goldanien/ (mit Passwort). Der Spielstand bleibt im eigenen Browser.
+
+## Aufbau
+
+Das Spiel besteht aus vielen einzelnen Dateien, nach Themen geordnet. `index.html` fragt das Passwort ab, dann holt `start/lader.js` alle Teile und setzt sie im Browser zusammen.
+
+| Ordner | Inhalt |
+|---|---|
+| `js/` | der Spielcode nach Themen: `stadt`, `strassen`, `bahn`, `luftfahrt`, `wasser`, `fussball`, `motorsport`, `weltraum`, `politik`, `geld`, `figuren`, `menue` und mehr |
+| `js/laender/` | was die Länder verbindet: Silberland, Brücke, Grenzen, Kartenrand |
+| `js/kern/` | Spielstand, Steuerung, Kamera, Ablauf |
+| `css/` und `seite/` | Aussehen und Aufbau der Menüs und Anzeigen |
+| `sprachen/` | alle Texte auf Deutsch, Englisch und Französisch |
+| `bibliothek/`, `schriften/`, `bilder/` | 3D-Bibliothek, Schriften, Bilder |
+| `tests/` | automatische Prüfungen |
+| `werkzeug/` | Programme zum Weiterentwickeln, Anleitung in [`werkzeug/ANLEITUNG.md`](werkzeug/ANLEITUNG.md) |
+| `aufbau.txt` | Liste aller Teile und ihre Reihenfolge |
+| `plan.json` | daraus berechnet: Größe und Prüfsumme jedes Teils |
+
+Dateien mit der Endung `.enc` sind mit dem Spielpasswort verschlossen. Dieses Projekt ist öffentlich, deshalb soll niemand den Code einfach mitnehmen können. Das Passwort steht nirgends im Projekt.
 
 ## Rechte
 
-© 2026 Goldanien City. **Alle Rechte vorbehalten.**
+© 2026 GOLDORIA. **Alle Rechte vorbehalten.**
 
 Wer das Passwort bekommen hat, darf kostenlos spielen. Kopieren, Verändern und Weiterveröffentlichen des Spiels oder von Teilen davon ist ohne Erlaubnis verboten. Dieses Projekt hat keine freie Lizenz.
 

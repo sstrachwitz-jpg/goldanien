@@ -1,0 +1,21 @@
+/* Anmeldeseite von GOLDORIA (die Schriften stehen in schriften.css) */
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(180deg,#12305c 0%,#1f5b94 58%,#e9a54a 100%) fixed;color:#fff;font-family:Nunito,system-ui,sans-serif;font-weight:700}
+form{width:100%;max-width:440px}
+h1{font-family:Bungee,Nunito,sans-serif;font-weight:400;font-size:44px;line-height:1.02;margin:0 0 20px}
+h1 b{display:block;font-weight:400;color:#ffc93c;font-size:clamp(44px,14vw,66px)}
+h1 small{display:block;font:900 clamp(13px,3.9vw,17px)/1.2 Nunito,sans-serif;letter-spacing:.09em;margin-top:10px}
+h1 i{display:block;font:italic 800 17px/1.2 Nunito,sans-serif;color:#ffe08a;margin-top:6px}
+label{display:block;font-size:18px;margin-bottom:10px}
+.z{display:flex;gap:8px}
+input[type=password],input[type=text]{flex:1;min-width:0;height:56px;border:0;border-radius:16px;padding:0 16px;font:inherit;font-size:19px;color:#0d2444;background:#fff}
+button{font:inherit;border:0;border-radius:16px;min-height:56px;cursor:pointer}
+#z{padding:0 16px;font-size:15px;background:#0d2444;color:#fff}
+#o{width:100%;margin-top:14px;font-size:20px;font-weight:900;background:#ffc93c;color:#1b1500}
+#o:disabled{opacity:.65}
+.m{display:flex;align-items:center;gap:10px;font-size:16px;margin:14px 0 0;min-height:44px;cursor:pointer}
+.m input{width:22px;height:22px;accent-color:#ffc93c}
+#s{min-height:26px;margin:12px 0 0;font-size:16px}
+:focus-visible{outline:3px solid #ffc93c;outline-offset:3px}
+#o:focus-visible{outline-color:#fff}
