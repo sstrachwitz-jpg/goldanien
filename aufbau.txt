@@ -96,6 +96,12 @@ js/wohnen/bauplaetze-und-haeuser.js
 js/innenraeume/grundlagen.js
 js/innenraeume/moebel.js
 js/innenraeume/wohnmoebel.js
+js/innenraeume/einrichtung-bausatz.js
+js/innenraeume/lokale.js
+js/innenraeume/aemter.js
+js/innenraeume/laeden.js
+js/innenraeume/freizeit-innen.js
+js/innenraeume/hallen.js
 js/stadt/rathaus-und-ministerien-fassaden.js
 js/stadt/tankstelle.js
 js/militaer/panzer.js
