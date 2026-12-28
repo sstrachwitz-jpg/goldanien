@@ -33,9 +33,9 @@
  {"p":"schriften/nunito.woff2","g":39152,"h":"20fc9b6fc618e7c3"}
 ],
 "sprachen": [
- {"p":"sprachen/de.txt","g":91913,"h":"f9471ee14d9cadf9","z":258012},
- {"p":"sprachen/en.txt","g":87479,"h":"feff3fd47b104193","z":243934},
- {"p":"sprachen/fr.txt","g":93669,"h":"24135eae72a0362e","z":276850}
+ {"p":"sprachen/de.txt","g":91921,"h":"66ece471ef470596","z":258028},
+ {"p":"sprachen/en.txt","g":87488,"h":"b7e512bb48702a96","z":243949},
+ {"p":"sprachen/fr.txt","g":93682,"h":"8c094a72bbb51917","z":276876}
 ],
 "start": [
  {"p":"js/start/ladeanzeige.js","g":5533,"h":"c6b3b63c69b3a30c","z":12121},
@@ -174,7 +174,7 @@
  {"p":"js/fussball/saison.js","g":4715,"h":"3974bff910503a2f","z":10377},
  {"p":"js/mehrspieler/duelle.js","g":1200,"h":"2733f5f51f6cfe92","z":2166},
  {"p":"js/fussball/saison-fenster.js","g":4730,"h":"974f89e35cba5aec","z":12902},
- {"p":"js/bahn/u-bahn.js","g":8355,"h":"c6858190841be7c4","z":18789},
+ {"p":"js/bahn/u-bahn.js","g":8420,"h":"4fd1cea314c586d5","z":18980},
  {"p":"js/stadt/kirchen.js","g":3996,"h":"e89fc6d725fbbfba","z":10319},
  {"p":"js/wasser/boote.js","g":6526,"h":"61726c4bce9ae8fc","z":17057},
  {"p":"js/wasser/hafen.js","g":5007,"h":"a51ec7d24bde2939","z":12998},
