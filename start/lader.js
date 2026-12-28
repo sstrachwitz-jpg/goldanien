@@ -37,12 +37,13 @@ document.documentElement.lang=TX[l]?l:'en';$('l').textContent=t[0];$('z').textCo
 const sag=x=>{$('s').textContent=x||''},frei=()=>{$('o').disabled=false};
 
 /* ---------- Teile holen: jeder hat eine Pruefsumme, dadurch bleibt nichts Altes haengen ---------- */
-const PL={};let geladen=0,ganz=1,zeigen=true;
+let geladen=0,ganz=1,zeigen=true,
+ /* Ist das Passwort gemerkt, wird jedes Teil sofort nach dem Laden aufgeschlossen, waehrend die anderen noch unterwegs sind */vorab=null;
 async function plan(){for(let n=0;;n++)try{const r=await fetch('plan.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('plan '+r.status);return await r.json()}catch(e){if(n>3)throw e;await wart(500*2**n)}}
 async function teil(q){for(let n=0;;n++)try{
   const r=await fetch(q.p+(q.z?'.enc':'')+'?v='+q.h+(n>1?'&n='+Date.now():''),{cache:n?'reload':'force-cache'});if(!r.ok)throw Error(q.p+' '+r.status);
   const b=await r.arrayBuffer();if(hex(await C.digest('SHA-256',b)).slice(0,16)!==q.h)throw Error(q.p+' passt nicht');
-  geladen+=q.g;if(zeigen)sag(t[5]+' '+Math.floor(99*geladen/ganz)+' %');return new Uint8Array(b)}catch(e){if(n>3)throw e;await wart(400*2**n)}}
+  geladen+=q.g;if(zeigen)sag(t[5]+' '+Math.floor(99*geladen/ganz)+' %');const u=new Uint8Array(b);return{u,o:vorab&&q.z?vorab.then(k=>auf(k,q,u)).catch(()=>null):null}}catch(e){if(n>3)throw e;await wart(400*2**n)}}
 async function laden(){for(let n=0;;n++){const P=await plan(),L=noetig(P,spiel),R=new Map();geladen=0;ganz=L.reduce((a,q)=>a+q.g,0);
   try{let i=0;const lauf=async()=>{while(i<L.length){const q=L[i++];R.set(q.p,await teil(q))}};await Promise.all(Array.from({length:Math.min(24,L.length)},lauf));return{P,L,R}}
   catch(e){/* waehrend des Ladens kam ein Update heraus: noch einmal mit dem neuen Plan */if(n>1||(await plan()).version===P.version)throw e}}}
@@ -56,10 +57,10 @@ const ableiten=(p,s)=>C.importKey('raw',new TextEncoder().encode(norm(p)),'PBKDF
 async function auspacken(u,n){if(window.DecompressionStream)try{const o=new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());if(o.length===n)return o}catch(e){}return entpacker(u,n)}
 async function auf(k,q,b){const d=await C.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:new TextEncoder().encode(q.p)},k,b.subarray(12)),u=await auspacken(new Uint8Array(d),q.z);return lesbar(q.p,u)}
 async function oeffnen(roh,D,vorher){const k=await C.importKey('raw',roh,'AES-GCM',false,['decrypt']),X=new Map(),zu=D.L.filter(q=>q.z);
+  const teilAuf=async q=>{const r=D.R.get(q.p);X.set(q.p,r.o&&await r.o||await auf(k,q,r.u))};
   /* ein kleines Teil zuerst: Stimmt das Passwort nicht, ist hier Schluss */
-  X.set(zu[0].p,await auf(k,zu[0],D.R.get(zu[0].p)));
-  await Promise.all(zu.slice(1).map(async q=>X.set(q.p,await auf(k,q,D.R.get(q.p)))));
-  const seite=bauen(D.P,p=>X.has(p)?X.get(p):lesbar(p,D.R.get(p)),spiel);if(vorher)vorher();document.open();document.write(seite);document.close()}
+  await teilAuf(zu[0]);await Promise.all(zu.slice(1).map(teilAuf));
+  const seite=bauen(D.P,p=>X.has(p)?X.get(p):lesbar(p,D.R.get(p).u),spiel);if(vorher)vorher();document.open();document.write(seite);document.close()}
 
 /* Auspacken fuer aeltere Geraete */
 function entpacker(b,n){const o=new Uint8Array(n),LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LX=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],DB=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577],DX=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];let p=0,w=0,h=0,q=0;
@@ -74,6 +75,7 @@ sag(t[5]);let D=null;
 $('z').onclick=()=>{const p=$('p'),a=p.type==='password';p.type=a?'text':'password';$('z').textContent=t[a?2:1];p.focus()};
 /* Ist das Passwort schon gemerkt, geht es ohne Eingabe weiter. Sonst kann man schon tippen, waehrend das Spiel laedt */
 const schluessel=lies('sessionStorage',K)||lies('localStorage',K),gemerkt=/^[0-9a-f]{64}$/.test(schluessel||'');
+if(gemerkt)vorab=C.importKey('raw',Uint8Array.from(schluessel.match(/../g),x=>parseInt(x,16)),'AES-GCM',false,['decrypt']);
 const L=laden();L.catch(()=>{sag(t[10]);$('o').disabled=true});
 $('f').onsubmit=async e=>{e.preventDefault();if($('o').disabled)return;const p=$('p').value;if(!norm(p)){sag(t[8]);$('p').focus();return}
   $('o').disabled=true;zeigen=true;

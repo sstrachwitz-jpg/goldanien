@@ -227,6 +227,7 @@ js/militaer/forschung.js
 js/militaer/tor-und-flugverbot.js
 js/luftfahrt/startbahn.js
 js/militaer/seeschlacht.js
+js/grafik/sichtbar.js
 js/grafik/gleiche-teile.js
 js/politik/regierungswagen.js
 js/politik/regierungsfluege.js
