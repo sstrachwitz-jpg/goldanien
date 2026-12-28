@@ -65,6 +65,8 @@ js/natur/gras-und-blumen.js
 js/grafik/boden.js
 js/grafik/wasser.js
 js/stadt/vorlagen-und-flaggen.js
+js/wohnen/haus-bausatz.js
+js/wohnen/stadthaeuser.js
 js/stadt/wahrzeichen.js
 js/stadt/haeuserbloecke.js
 js/stadt/zentralpark.js
@@ -93,6 +95,7 @@ js/stadt/weihnachten.js
 js/wohnen/bauplaetze-und-haeuser.js
 js/innenraeume/grundlagen.js
 js/innenraeume/moebel.js
+js/innenraeume/wohnmoebel.js
 js/stadt/rathaus-und-ministerien-fassaden.js
 js/stadt/tankstelle.js
 js/militaer/panzer.js
@@ -116,6 +119,7 @@ js/spieler/spieler-und-garage.js
 js/fussball/ball.js
 js/mehrspieler/verbindung.js
 js/wohnen/bauen.js
+js/wohnen/eigene-haeuser.js
 js/wohnen/eigenheime.js
 js/wohnen/bauland.js
 js/waffen/modelle.js
@@ -235,6 +239,7 @@ js/freizeit/opernhaus.js
 js/luftfahrt/gaeste-stellplaetze.js
 js/wasser/hafenstadt.js
 js/wohnen/eigene-wohnung.js
+js/wohnen/haus-innen.js
 js/grafik/tempo.js
 js/luftfahrt/flugzeug-haendler.js
 js/laender/silberland-stadt.js
