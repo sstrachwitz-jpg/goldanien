@@ -58,6 +58,7 @@ js/grafik/schatten.js
 js/grafik/texturen.js
 js/grafik/fassaden.js
 js/grafik/jahreszeiten.js
+js/stadt/laternen.js
 js/grafik/schnee.js
 js/grafik/formen.js
 js/natur/baeume.js
