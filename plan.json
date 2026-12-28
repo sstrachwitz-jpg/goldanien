@@ -10,7 +10,7 @@
  {"p":"css/grund.css","g":449,"h":"cc4b8bc051057802","z":687},
  {"p":"css/anzeige.css","g":2688,"h":"322438f2d1cf1266","z":10682},
  {"p":"css/steuerung.css","g":563,"h":"664b063170acb766","z":1230},
- {"p":"css/fenster.css","g":1938,"h":"4a4beb7ad50f071e","z":6676},
+ {"p":"css/fenster.css","g":2095,"h":"798d8609606893a0","z":7223},
  {"p":"css/hauptmenue.css","g":3127,"h":"e9fef5eb16690303","z":10769},
  {"p":"css/karte-und-zeitung.css","g":1717,"h":"0acdd7701a857e95","z":5128},
  {"p":"css/meldungen.css","g":819,"h":"b96db7cc4baa2140","z":1937}
@@ -33,9 +33,9 @@
  {"p":"schriften/nunito.woff2","g":39152,"h":"20fc9b6fc618e7c3"}
 ],
 "sprachen": [
- {"p":"sprachen/de.txt","g":91751,"h":"aeab3c9c595b4f43","z":257643},
- {"p":"sprachen/en.txt","g":87312,"h":"bc88ebc92bb3f9ed","z":243548},
- {"p":"sprachen/fr.txt","g":93475,"h":"bcd55103681250a0","z":276411}
+ {"p":"sprachen/de.txt","g":91913,"h":"f9471ee14d9cadf9","z":258012},
+ {"p":"sprachen/en.txt","g":87479,"h":"feff3fd47b104193","z":243934},
+ {"p":"sprachen/fr.txt","g":93669,"h":"24135eae72a0362e","z":276850}
 ],
 "start": [
  {"p":"js/start/ladeanzeige.js","g":5533,"h":"c6b3b63c69b3a30c","z":12121},
@@ -77,8 +77,8 @@
  {"p":"js/fussball/spielfelder.js","g":1984,"h":"215558dc56fedb0a","z":4097},
  {"p":"js/grafik/zusammenfassen.js","g":1406,"h":"5486c44f7eb2cf43","z":3363},
  {"p":"js/bahn/bahnhof-und-gleise.js","g":435,"h":"4939984a7d18e8e8","z":608},
- {"p":"js/bahn/haltestellen.js","g":2007,"h":"be755dc9925e2b93","z":4328},
- {"p":"js/laender/see-und-bruecke.js","g":3823,"h":"cb17880a9f0f9802","z":9732},
+ {"p":"js/bahn/haltestellen.js","g":1981,"h":"72ecb2bea5112302","z":4283},
+ {"p":"js/laender/see-und-bruecke.js","g":3927,"h":"f7d1950a871d4bf5","z":9945},
  {"p":"js/stadt/neue-mitte.js","g":794,"h":"83ad7ac7d5acf9da","z":1269},
  {"p":"js/politik/regierungsviertel.js","g":5891,"h":"955c61341ddaa942","z":14355},
  {"p":"js/stadt/wohnviertel.js","g":4839,"h":"420d42b0052fd0fd","z":10958},
@@ -130,7 +130,7 @@
  {"p":"js/waffen/modelle.js","g":4710,"h":"74b3595f036f8bbb","z":12312},
  {"p":"js/waffen/schuesse-und-effekte.js","g":8848,"h":"38b85d465cc2a88f","z":21054},
  {"p":"js/karte/stadtplan.js","g":5968,"h":"da8c926d193d2765","z":14376},
- {"p":"js/menue/uebersicht.js","g":10109,"h":"6098b7420a0847d7","z":24871},
+ {"p":"js/menue/uebersicht.js","g":10117,"h":"f8ff7bc324d3ee46","z":24881},
  {"p":"js/kern/speichern.js","g":1845,"h":"9b19b1e48bbeac4c","z":3817},
  {"p":"js/polizei/fahndung.js","g":974,"h":"961efa5c4cf4e389","z":1864},
  {"p":"js/kern/ton.js","g":510,"h":"97a8bc7391cf55b7","z":1096},
@@ -166,15 +166,15 @@
  {"p":"js/grafik/feuerwerk.js","g":354,"h":"6775ede84fcdb682","z":509},
  {"p":"js/kern/kollision.js","g":684,"h":"e4a459d7c76f65f1","z":1184},
  {"p":"js/kern/eingabe.js","g":1185,"h":"e1bd367526d49160","z":2965},
- {"p":"js/spieler/aktionen.js","g":1577,"h":"04e39f9c4cf23fb3","z":3565},
- {"p":"js/politik/rathaus.js","g":5341,"h":"ae0b84f6485da1aa","z":12868},
+ {"p":"js/spieler/aktionen.js","g":1584,"h":"cb0df7b6601103a9","z":3580},
+ {"p":"js/politik/rathaus.js","g":5122,"h":"b9f9f839663f2d2f","z":12156},
  {"p":"js/karte/minikarte.js","g":1450,"h":"3f4a26cfed47bf80","z":3394},
  {"p":"js/kern/schleife.js","g":10216,"h":"1341f45ab1338835","z":24770},
  {"p":"js/grafik/bildtakt.js","g":7986,"h":"0aa6bff0ae0d8b7d","z":18158},
  {"p":"js/fussball/saison.js","g":4715,"h":"3974bff910503a2f","z":10377},
  {"p":"js/mehrspieler/duelle.js","g":1200,"h":"2733f5f51f6cfe92","z":2166},
  {"p":"js/fussball/saison-fenster.js","g":4730,"h":"974f89e35cba5aec","z":12902},
- {"p":"js/bahn/u-bahn.js","g":7959,"h":"83dbf81fbb48d3a4","z":18043},
+ {"p":"js/bahn/u-bahn.js","g":8355,"h":"c6858190841be7c4","z":18789},
  {"p":"js/stadt/kirchen.js","g":3996,"h":"e89fc6d725fbbfba","z":10319},
  {"p":"js/wasser/boote.js","g":6526,"h":"61726c4bce9ae8fc","z":17057},
  {"p":"js/wasser/hafen.js","g":5007,"h":"a51ec7d24bde2939","z":12998},
@@ -283,6 +283,7 @@
  {"p":"js/weltraum/mitreisende.js","g":1602,"h":"8b37fc96d7d4b125","z":3428},
  {"p":"js/weltraum/raketenteile-forschung.js","g":5178,"h":"a88c187da1db4cab","z":11479},
  {"p":"js/laender/silberland-westen.js","g":7031,"h":"de26861bd834dc34","z":15508},
+ {"p":"js/bahn/netzplan.js","g":6184,"h":"9c94f3a554827294","z":14701},
  {"p":"js/weltraum/mondstadt-bauen.js","g":5785,"h":"17969889c5f664ae","z":13247},
  {"p":"js/weltraum/sternenkuppel.js","g":16988,"h":"ef53fe494f04ca21","z":41002},
  {"p":"js/stadt/ortsschilder.js","g":1171,"h":"342f3d069160f8f3","z":2153},
@@ -330,7 +331,7 @@
  {"p":"js/strassen/buergersteige.js","g":5419,"h":"bddca8601d999841","z":12059},
  {"p":"js/laeden/neue-laeden.js","g":1446,"h":"e1800c5ae126517c","z":2883},
  {"p":"js/stadt/himmelsstadt.js","g":3485,"h":"b1faa54279d53259","z":6847},
- {"p":"js/menue/was-ist-neu.js","g":1617,"h":"ecb545614bd3b696","z":2816},
+ {"p":"js/menue/was-ist-neu.js","g":1665,"h":"8bcbe687b1b73aff","z":2913},
  {"p":"js/kern/losspielen.js","g":216,"h":"459ea16c22764a36","z":259}
 ]
 }

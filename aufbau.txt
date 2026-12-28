@@ -284,6 +284,7 @@ js/fussball/mannschaftsbus.js
 js/weltraum/mitreisende.js
 js/weltraum/raketenteile-forschung.js
 js/laender/silberland-westen.js
+js/bahn/netzplan.js
 js/weltraum/mondstadt-bauen.js
 js/weltraum/sternenkuppel.js
 js/stadt/ortsschilder.js
