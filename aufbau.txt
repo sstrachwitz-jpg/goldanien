@@ -85,6 +85,8 @@ js/stadt/neue-mitte.js
 js/politik/regierungsviertel.js
 js/stadt/wohnviertel.js
 js/freizeit/freizeitpark-gelaende.js
+js/stadt/klassizismus.js
+js/stadt/mall-aussen.js
 js/geld/boersengebaeude.js
 js/bahn/bahnuebergaenge.js
 js/freizeit/casino-gebaeude.js
@@ -101,6 +103,7 @@ js/innenraeume/einrichtung-bausatz.js
 js/innenraeume/lokale.js
 js/innenraeume/aemter.js
 js/innenraeume/laeden.js
+js/innenraeume/mall.js
 js/innenraeume/freizeit-innen.js
 js/innenraeume/hallen.js
 js/stadt/rathaus-und-ministerien-fassaden.js
@@ -140,6 +143,7 @@ js/laeden/einkaufen.js
 js/figuren/kleidung.js
 js/fussball/trikots.js
 js/fussball/fanshop.js
+js/laeden/vorschau.js
 js/politik/landesflagge.js
 js/fussball/siegerehrung.js
 js/stadt/bevoelkerung.js
@@ -186,6 +190,7 @@ js/fussball/freundschaftsspiele.js
 js/zeitung/kurier.js
 js/kern/kamera.js
 js/fussball/spieltag.js
+js/geld/mitarbeiter.js
 js/geld/firmen.js
 js/fussball/superstars.js
 js/fussball/parkplatz-und-fans.js
@@ -236,6 +241,7 @@ js/laender/kartenrand.js
 js/militaer/militaerstrasse.js
 js/luftfahrt/lackierung.js
 js/fussball/fanshops-und-tickets.js
+js/fussball/platz-finden.js
 js/menue/rueckfrage-verkauf.js
 js/politik/regierungsparkplaetze.js
 js/luftfahrt/terminal-2.js
@@ -250,6 +256,7 @@ js/wohnen/eigene-wohnung.js
 js/wohnen/haus-innen.js
 js/grafik/tempo.js
 js/luftfahrt/flugzeug-haendler.js
+js/stadt/weihnachtsschmuck.js
 js/laender/silberland-stadt.js
 js/luftfahrt/fahrwerk.js
 js/polizei/innenministerium.js
@@ -322,6 +329,7 @@ js/fussball/fanshop-innen.js
 js/fussball/hosen.js
 js/fussball/spielergesichter.js
 js/fussball/elf-gegen-elf.js
+js/fussball/wasserspiele.js
 js/fussball/stadion-ausbau.js
 js/fussball/arena-20.js
 js/fussball/werbeteppiche.js
@@ -330,6 +338,7 @@ js/motorsport/startseite.js
 js/menue/unternehmen-und-jobs.js
 js/werbung/marken.js
 js/spieler/jobs-testwelt.js
+js/figuren/personal.js
 js/strassen/anschluesse.js
 js/strassen/buergersteige.js
 js/laeden/neue-laeden.js
