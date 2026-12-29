@@ -100,6 +100,7 @@ js/innenraeume/grundlagen.js
 js/innenraeume/moebel.js
 js/innenraeume/wohnmoebel.js
 js/innenraeume/einrichtung-bausatz.js
+js/innenraeume/echtes-fenster.js
 js/innenraeume/lokale.js
 js/innenraeume/aemter.js
 js/innenraeume/laeden.js
@@ -185,6 +186,7 @@ js/stadt/kirchen.js
 js/wasser/boote.js
 js/wasser/hafen.js
 js/wasser/faehre.js
+js/wasser/see-ufer.js
 js/karte/navigation.js
 js/fussball/freundschaftsspiele.js
 js/zeitung/kurier.js
