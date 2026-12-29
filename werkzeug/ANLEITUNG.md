@@ -33,7 +33,8 @@ Danach committen und auf `main` pushen, GitHub Pages veröffentlicht von selbst.
 
 - Alles in `js/entwickler/` ist mit dem Entwickler-Passwort verschlossen und wird für Spieler gar nicht geladen. Anderer Code darf sich nicht darauf verlassen: vorher `ENTW` prüfen.
 - `plan.json` enthält unter `schloss.e` den Spielschlüssel, eingepackt für Entwickler. So öffnet ihr Passwort alles, das der Spieler nur das Spiel.
-- Shop: `js/shop/`. Festes Angebot in `js/shop/shop.js`, Skins in `js/shop/skins.js` und `js/shop/skin-halloween.js`. Skins stehen erst im Shop, wenn ein Entwickler sie in der Werkstatt mit einem Preis hineinstellt.
+- Shop: `js/shop/`. Festes Angebot in `js/shop/artikel.js`, Skins in `js/shop/skins.js` und den Dateien `skin-….js`. Skins stehen erst im Shop, wenn ein Entwickler sie in der Werkstatt mit Preis und Kategorie hineinstellt, auf Wunsch mit Countdown und „Danach nie wieder“. Die Hintergründe der Skins malt `js/shop/hintergrund.js`.
+- Diamanten gibt es nur für echtes Geld: Pakete und Bezahl-Links trägt der Entwickler in der Werkstatt ein und schreibt dort nach der Zahlung einen Code für den Spieler.
 - Was Entwickler veröffentlichen, liegt verschlossen in `shop/<Nummer>.txt`, siehe `shop/LIESMICH.md`.
 
 ## Regeln für den Code

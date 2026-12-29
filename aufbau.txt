@@ -237,6 +237,7 @@ js/luftfahrt/startbahn.js
 js/militaer/seeschlacht.js
 js/grafik/sichtbar.js
 js/grafik/gleiche-teile.js
+js/grafik/speicher.js
 js/politik/regierungswagen.js
 js/politik/regierungsfluege.js
 js/luftfahrt/landehilfe.js
@@ -353,8 +354,11 @@ js/shop/weihnachtsmann.js
 js/shop/skin-bausatz.js
 js/shop/skins.js
 js/shop/skin-halloween.js
+js/shop/skin-ritter.js
+js/shop/hintergrund.js
 js/shop/artikel.js
 js/shop/shop.js
+js/entwickler/diamanten-codes.js
 js/entwickler/shop-werkstatt.js
 js/menue/was-ist-neu.js
 js/kern/losspielen.js
