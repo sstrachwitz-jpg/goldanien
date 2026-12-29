@@ -236,6 +236,7 @@ js/luftfahrt/startbahn.js
 js/militaer/seeschlacht.js
 js/grafik/sichtbar.js
 js/grafik/gleiche-teile.js
+js/grafik/speicher.js
 js/politik/regierungswagen.js
 js/politik/regierungsfluege.js
 js/luftfahrt/landehilfe.js

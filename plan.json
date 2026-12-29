@@ -1,6 +1,6 @@
 {
 "spiel_name": "GOLDORIA",
-"version": "2026-12-28p",
+"version": "2026-12-28p2",
 "schloss": {"n":1000000,"s":"iu2Vlw1Bv8Dz4q7/YClHAg=="},
 "kopf": [
  {"p":"seite/kopf.html","g":298,"h":"e27552ffc546ad4f","z":382}
@@ -33,39 +33,39 @@
  {"p":"schriften/nunito.woff2","g":39152,"h":"20fc9b6fc618e7c3"}
 ],
 "sprachen": [
- {"p":"sprachen/de.txt","g":93254,"h":"6a8d30b9b80d8de4","z":261240},
- {"p":"sprachen/en.txt","g":88765,"h":"15af1096cbaf6899","z":247109},
- {"p":"sprachen/fr.txt","g":95078,"h":"dd62935ce36a5bca","z":280405}
+ {"p":"sprachen/de.txt","g":93298,"h":"08594fd0aaf8e605","z":261335},
+ {"p":"sprachen/en.txt","g":88806,"h":"95d1f485254c945e","z":247201},
+ {"p":"sprachen/fr.txt","g":95125,"h":"d09ca0f9d9f32b28","z":280503}
 ],
 "start": [
  {"p":"js/start/ladeanzeige.js","g":5594,"h":"9ab5c390fad11d19","z":12256},
  {"p":"js/start/sprache.js","g":3773,"h":"5b81ac596cc70c05","z":8246}
 ],
 "bibliothek": [
- {"p":"bibliothek/three.js","g":149647,"h":"8ae3623de795c0c5","z":603445}
+ {"p":"bibliothek/three.js","g":149672,"h":"df8b07f9d5119c81","z":603490}
 ],
 "spiel": [
  {"p":"js/kern/matrix-tempo.js","g":495,"h":"1e0b86134042d495","z":832},
  {"p":"js/kern/start.js","g":858,"h":"5f0ff442adbb60de","z":1500},
  {"p":"js/kern/spieldaten.js","g":820,"h":"5635400fee976fa0","z":1423},
- {"p":"js/kern/spieltag-und-welten.js","g":2067,"h":"bba8cc1c1155066f","z":3888},
+ {"p":"js/kern/spieltag-und-welten.js","g":2068,"h":"a7bf1b275654de61","z":3889},
  {"p":"js/geld/bauten.js","g":3863,"h":"6f13c64a7166bd83","z":11450},
  {"p":"js/kern/rechnen.js","g":1084,"h":"06621b61abf17b7c","z":1724},
  {"p":"js/kern/welt-auf.js","g":218,"h":"7cf8d2641f69dc96","z":235},
  {"p":"js/grafik/szene.js","g":1635,"h":"a344664a02a52349","z":3850},
  {"p":"js/grafik/schatten.js","g":1236,"h":"d5ee6be656f2d401","z":2519},
  {"p":"js/grafik/texturen.js","g":260,"h":"c4804635915eeeab","z":297},
- {"p":"js/grafik/fassaden.js","g":10135,"h":"858c21a0db03437f","z":23582},
+ {"p":"js/grafik/fassaden.js","g":10144,"h":"055f1f4344df9ff7","z":23591},
  {"p":"js/grafik/jahreszeiten.js","g":2814,"h":"db289f38c1907a9f","z":5422},
  {"p":"js/stadt/laternen.js","g":7675,"h":"4ded3a077c8a677e","z":18462},
  {"p":"js/grafik/schnee.js","g":1275,"h":"d0a6c607c9f00968","z":2298},
  {"p":"js/grafik/formen.js","g":1735,"h":"fb785f34ef25dcf1","z":3907},
  {"p":"js/natur/baeume.js","g":5582,"h":"f67c2d4b33c31808","z":12400},
  {"p":"js/natur/gras-und-blumen.js","g":9340,"h":"c4b2c0f8f02ffbe1","z":21776},
- {"p":"js/grafik/boden.js","g":3197,"h":"85a12ae789274e98","z":6873},
+ {"p":"js/grafik/boden.js","g":3205,"h":"d5424d306002599c","z":6882},
  {"p":"js/grafik/wasser.js","g":2855,"h":"d207de9ab425bff8","z":5256},
  {"p":"js/stadt/vorlagen-und-flaggen.js","g":3442,"h":"5d59b5ab4fb993c8","z":7899},
- {"p":"js/wohnen/haus-bausatz.js","g":9446,"h":"e1ef682012db5c7f","z":21302},
+ {"p":"js/wohnen/haus-bausatz.js","g":9453,"h":"d235c9128d64b96a","z":21312},
  {"p":"js/wohnen/stadthaeuser.js","g":3090,"h":"d69986e6de4bb2d7","z":6984},
  {"p":"js/stadt/wahrzeichen.js","g":4351,"h":"9e4c063a9aa61b69","z":10660},
  {"p":"js/stadt/haeuserbloecke.js","g":7550,"h":"79a0f48e4a0cfae3","z":20387},
@@ -83,9 +83,9 @@
  {"p":"js/stadt/neue-mitte.js","g":794,"h":"83ad7ac7d5acf9da","z":1269},
  {"p":"js/politik/regierungsviertel.js","g":5876,"h":"e0397662898e5372","z":14266},
  {"p":"js/stadt/wohnviertel.js","g":4707,"h":"af9c18e73e9c805b","z":10663},
- {"p":"js/freizeit/freizeitpark-gelaende.js","g":3101,"h":"b330198aed0d8a8f","z":6174},
+ {"p":"js/freizeit/freizeitpark-gelaende.js","g":3107,"h":"827b8c552c6e2646","z":6183},
  {"p":"js/stadt/klassizismus.js","g":6105,"h":"56a69c78fbae0bd3","z":15131},
- {"p":"js/stadt/mall-aussen.js","g":9445,"h":"e9e2a9f4e114470b","z":22518},
+ {"p":"js/stadt/mall-aussen.js","g":9453,"h":"2933defc2b52e4c2","z":22545},
  {"p":"js/geld/boersengebaeude.js","g":2519,"h":"9147a9c33c0ac512","z":5062},
  {"p":"js/bahn/bahnuebergaenge.js","g":954,"h":"9ddc0d3cea11a12a","z":1840},
  {"p":"js/freizeit/casino-gebaeude.js","g":1369,"h":"4aca2442897eb739","z":2846},
@@ -96,7 +96,7 @@
  {"p":"js/stadt/weihnachten.js","g":237,"h":"df5a981a86077bdd","z":273},
  {"p":"js/wohnen/bauplaetze-und-haeuser.js","g":7942,"h":"395fc35fc2b818dc","z":18502},
  {"p":"js/innenraeume/grundlagen.js","g":5652,"h":"f5598dc0c95264ed","z":12392},
- {"p":"js/innenraeume/moebel.js","g":7792,"h":"b8054d7ac5d431aa","z":18139},
+ {"p":"js/innenraeume/moebel.js","g":7800,"h":"8c524e07c9fee542","z":18151},
  {"p":"js/innenraeume/wohnmoebel.js","g":17946,"h":"1020bdf5076d585f","z":47203},
  {"p":"js/innenraeume/einrichtung-bausatz.js","g":18619,"h":"c114942427b9c52c","z":47612},
  {"p":"js/innenraeume/echtes-fenster.js","g":2728,"h":"40159930eb4f426c","z":5855},
@@ -121,8 +121,8 @@
  {"p":"js/figuren/gesicht.js","g":7508,"h":"246b53f4a04d3a41","z":17183},
  {"p":"js/figuren/koerper.js","g":8509,"h":"ade024f80b461cb8","z":19281},
  {"p":"js/figuren/bewegung.js","g":5633,"h":"03cf15aa561dab7e","z":11920},
- {"p":"js/fahrzeuge/modellbau.js","g":3620,"h":"e20590ea214ff42a","z":7520},
- {"p":"js/fahrzeuge/autos.js","g":6155,"h":"159923b543aecf81","z":14381},
+ {"p":"js/fahrzeuge/modellbau.js","g":3693,"h":"8314034fd12fe1be","z":7639},
+ {"p":"js/fahrzeuge/autos.js","g":6156,"h":"75902feef1df3c56","z":14382},
  {"p":"js/luftfahrt/flugzeug-modelle.js","g":5372,"h":"392ea534922b5ec1","z":14508},
  {"p":"js/verkehr/autos-und-fussgaenger.js","g":2519,"h":"0288477aa980d62a","z":6023},
  {"p":"js/spieler/spieler-und-garage.js","g":1876,"h":"c65ff0fc46c51042","z":3405},
@@ -158,7 +158,7 @@
  {"p":"js/fussball/vereinsheim.js","g":2843,"h":"7eb92f1d35060e93","z":7782},
  {"p":"js/fussball/finale-und-kalender.js","g":3458,"h":"363cbdb9c9228ea0","z":7348},
  {"p":"js/fussball/stadion-stufen.js","g":2171,"h":"2f6398996cc5b092","z":3996},
- {"p":"js/fussball/stadion-bau.js","g":13132,"h":"0fa02b122295d3a1","z":33047},
+ {"p":"js/fussball/stadion-bau.js","g":13172,"h":"d1e43ca803466e5a","z":33119},
  {"p":"js/fussball/training.js","g":2864,"h":"1d0446c7cf01d051","z":5771},
  {"p":"js/fussball/kader-und-transfers.js","g":7734,"h":"63ba52745c0c9f0a","z":18247},
  {"p":"js/spieler/kronjuwelen.js","g":4085,"h":"a25e27ec731fca3f","z":9486},
@@ -176,7 +176,7 @@
  {"p":"js/politik/rathaus.js","g":5141,"h":"a7528818f8ecb534","z":12213},
  {"p":"js/karte/minikarte.js","g":1462,"h":"90f3bf2f6bdcb412","z":3407},
  {"p":"js/kern/schleife.js","g":10861,"h":"240503a5bf571b61","z":26024},
- {"p":"js/grafik/bildtakt.js","g":8062,"h":"e67a0c02de473780","z":18449},
+ {"p":"js/grafik/bildtakt.js","g":8070,"h":"0dd36a1815237b14","z":18483},
  {"p":"js/fussball/saison.js","g":4715,"h":"3974bff910503a2f","z":10377},
  {"p":"js/mehrspieler/duelle.js","g":1200,"h":"2733f5f51f6cfe92","z":2166},
  {"p":"js/fussball/saison-fenster.js","g":4730,"h":"974f89e35cba5aec","z":12902},
@@ -205,7 +205,7 @@
  {"p":"js/politik/ministerien.js","g":8850,"h":"5d5ed3872edde270","z":20009},
  {"p":"js/spieler/profil.js","g":3831,"h":"faa7419e5d3b9c82","z":7900},
  {"p":"js/wohnen/kleiderschrank.js","g":1343,"h":"41782971edf4d018","z":2482},
- {"p":"js/strassen/schilder.js","g":2620,"h":"eeae146570069d1b","z":5405},
+ {"p":"js/strassen/schilder.js","g":2627,"h":"74d059fa5ff8ee0c","z":5414},
  {"p":"js/politik/haushalt.js","g":10108,"h":"09c4ed93e1dc9492","z":23592},
  {"p":"js/strassen/ringstrassen.js","g":4288,"h":"434e63914a095ad2","z":9618},
  {"p":"js/polizei/hubschrauber.js","g":1718,"h":"ef2342133366ede9","z":3428},
@@ -235,6 +235,7 @@
  {"p":"js/militaer/seeschlacht.js","g":2227,"h":"6b62e4e7eef44893","z":4274},
  {"p":"js/grafik/sichtbar.js","g":2140,"h":"f5f7f4d660b0ceec","z":4330},
  {"p":"js/grafik/gleiche-teile.js","g":4769,"h":"c674c8b0826698b2","z":10926},
+ {"p":"js/grafik/speicher.js","g":3423,"h":"41212d68631623c7","z":7241},
  {"p":"js/politik/regierungswagen.js","g":4023,"h":"21cd304eff42053a","z":9075},
  {"p":"js/politik/regierungsfluege.js","g":8494,"h":"3dc9de64f31efc5f","z":19019},
  {"p":"js/luftfahrt/landehilfe.js","g":2555,"h":"2781e3f004afc7dc","z":4806},
@@ -345,6 +346,6 @@
  {"p":"js/laeden/neue-laeden.js","g":3544,"h":"c32ced72822d4c9d","z":8783},
  {"p":"js/stadt/himmelsstadt.js","g":3485,"h":"b1faa54279d53259","z":6847},
  {"p":"js/menue/was-ist-neu.js","g":2650,"h":"2917a4d06a7669ca","z":5084},
- {"p":"js/kern/losspielen.js","g":216,"h":"459ea16c22764a36","z":259}
+ {"p":"js/kern/losspielen.js","g":241,"h":"b920b8ad39ba9891","z":294}
 ]
 }
