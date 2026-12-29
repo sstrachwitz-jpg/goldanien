@@ -18,12 +18,14 @@ Das Spiel besteht aus vielen einzelnen Dateien, nach Themen geordnet. `index.htm
 | `css/` und `seite/` | Aussehen und Aufbau der Menüs und Anzeigen |
 | `sprachen/` | alle Texte auf Deutsch, Englisch und Französisch |
 | `bibliothek/`, `schriften/`, `bilder/` | 3D-Bibliothek, Schriften, Bilder |
+| `js/entwickler/` | Testmodus und Shop-Werkstatt, nur mit dem Entwickler-Passwort zu öffnen |
+| `shop/` | was Entwickler in den Shop gestellt haben |
 | `tests/` | automatische Prüfungen |
 | `werkzeug/` | Programme zum Weiterentwickeln, Anleitung in [`werkzeug/ANLEITUNG.md`](werkzeug/ANLEITUNG.md) |
 | `aufbau.txt` | Liste aller Teile und ihre Reihenfolge |
 | `plan.json` | daraus berechnet: Größe und Prüfsumme jedes Teils |
 
-Dateien mit der Endung `.enc` sind mit dem Spielpasswort verschlossen. Dieses Projekt ist öffentlich, deshalb soll niemand den Code einfach mitnehmen können. Das Passwort steht nirgends im Projekt.
+Dateien mit der Endung `.enc` sind mit dem Spielpasswort verschlossen. Dieses Projekt ist öffentlich, deshalb soll niemand den Code einfach mitnehmen können. Es gibt zwei Passwörter: eines für alle Spieler und eines für Entwickler, die zusätzlich die Testversion und die Shop-Werkstatt haben. Beide stehen nirgends im Projekt.
 
 ## Rechte
 

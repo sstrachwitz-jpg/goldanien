@@ -7,15 +7,17 @@ Gebraucht wird Node.js ab Version 20, für die Tests zusätzlich Playwright mit 
 ## Ablauf
 
 ```sh
-PW="…" node werkzeug/oeffnen.mjs      # 1. alle Teile lesbar nach quelle/ legen
+export PW="…" PWE="…"                  # Passwort der Spieler und der Entwickler
+node werkzeug/oeffnen.mjs             # 1. alle Teile lesbar nach quelle/ legen
 #                                       2. in quelle/ ändern
-node werkzeug/testseite.mjs           # 3. Testseite bauen (quelle/test.html)
+node werkzeug/testseite.mjs           # 3. Testseite bauen (quelle/test.html, Fassung der Entwickler)
+node werkzeug/testseite.mjs --nutzer  #    Fassung der Spieler (quelle/test_nutzer.html)
 quelle/tests/lauf.sh                  # 4. alle Tests, Stand mit quelle/tests/stand.sh
-PW="…" node werkzeug/schliessen.mjs   # 5. prüfen, Geändertes verschließen, plan.json schreiben
+node werkzeug/schliessen.mjs          # 5. prüfen, Geändertes verschließen, plan.json schreiben
 node werkzeug/server.mjs              # 6. wie im Internet ansehen: http://localhost:8080/goldanien/
 ```
 
-Danach committen und auf `main` pushen, GitHub Pages veröffentlicht von selbst. Auf `main` kommt nur, was alle Tests bestanden hat.
+Danach committen und auf `main` pushen, GitHub Pages veröffentlicht von selbst. Auf `main` kommt nur, was alle Tests bestanden hat. Vorher `git fetch` und `main` hereinholen: Entwickler legen über das Spiel neue Shop-Listen an.
 
 `quelle/` steht in `.gitignore` und darf nie ins Projekt. `schliessen.mjs` meldet, wenn etwas offen herumliegt, was verschlossen gehört.
 
@@ -26,6 +28,13 @@ Danach committen und auf `main` pushen, GitHub Pages veröffentlicht von selbst.
 3. Texte in alle drei Dateien in `sprachen/` schreiben, immer in dieselbe Zeile. `{}` steht für Zahlen und Namen.
 4. Einen Test nach `quelle/tests/` legen und in `quelle/tests/liste.txt` eintragen.
 5. `SVER` in `js/kern/spieltag-und-welten.js` erhöhen, sonst erkennt das Spiel die neue Version nicht. Neues für die Spieler steht in `js/menue/was-ist-neu.js`.
+
+## Spieler und Entwickler
+
+- Alles in `js/entwickler/` ist mit dem Entwickler-Passwort verschlossen und wird für Spieler gar nicht geladen. Anderer Code darf sich nicht darauf verlassen: vorher `ENTW` prüfen.
+- `plan.json` enthält unter `schloss.e` den Spielschlüssel, eingepackt für Entwickler. So öffnet ihr Passwort alles, das der Spieler nur das Spiel.
+- Shop: `js/shop/`. Festes Angebot in `js/shop/shop.js`, Skins in `js/shop/skins.js` und `js/shop/skin-halloween.js`. Skins stehen erst im Shop, wenn ein Entwickler sie in der Werkstatt mit einem Preis hineinstellt.
+- Was Entwickler veröffentlichen, liegt verschlossen in `shop/<Nummer>.txt`, siehe `shop/LIESMICH.md`.
 
 ## Regeln für den Code
 

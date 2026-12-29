@@ -11,6 +11,7 @@ css/anzeige.css
 css/steuerung.css
 css/fenster.css
 css/hauptmenue.css
+css/shop.css
 css/karte-und-zeitung.css
 css/meldungen.css
 
@@ -285,7 +286,9 @@ js/weltraum/grosse-ziele.js
 js/weltraum/raumstation.js
 js/weltraum/werft-und-marsbasis.js
 js/luftfahrt/zeppelin.js
-js/menue/testmodus.js
+js/kern/zahl-lesen.js
+js/entwickler/testmodus.js
+js/menue/spiel-bereit.js
 js/fahrzeuge/fahrzeugwechsel.js
 js/wohnen/hauseingang.js
 js/politik/flugabkommen.js
@@ -345,5 +348,13 @@ js/strassen/anschluesse.js
 js/strassen/buergersteige.js
 js/laeden/neue-laeden.js
 js/stadt/himmelsstadt.js
+js/shop/formen.js
+js/shop/weihnachtsmann.js
+js/shop/skin-bausatz.js
+js/shop/skins.js
+js/shop/skin-halloween.js
+js/shop/artikel.js
+js/shop/shop.js
+js/entwickler/shop-werkstatt.js
 js/menue/was-ist-neu.js
 js/kern/losspielen.js
