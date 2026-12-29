@@ -321,6 +321,7 @@ js/motorsport/menue.js
 js/motorsport/orte-und-karte.js
 js/motorsport/unfall.js
 js/motorsport/lastwagen-und-parkplaetze.js
+js/fussball/parkplatz-autos.js
 js/motorsport/anlage.js
 js/figuren/haende.js
 js/politik/angebote-aus-silberland.js
