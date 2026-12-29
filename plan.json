@@ -35,9 +35,9 @@
  {"p":"schriften/nunito.woff2","g":39152,"h":"20fc9b6fc618e7c3"}
 ],
 "sprachen": [
- {"p":"sprachen/de.txt","g":95072,"h":"44bc636ccc820b56","z":266136},
- {"p":"sprachen/en.txt","g":90422,"h":"142256a88aa14f58","z":251558},
- {"p":"sprachen/fr.txt","g":96875,"h":"3c78ef3335ddb421","z":285581}
+ {"p":"sprachen/de.txt","g":95093,"h":"47cc2ab3f6e63054","z":266307},
+ {"p":"sprachen/en.txt","g":90448,"h":"046f968f68a640f8","z":251705},
+ {"p":"sprachen/fr.txt","g":96902,"h":"7c82f2a6930b3b6a","z":285771}
 ],
 "start": [
  {"p":"js/start/ladeanzeige.js","g":5594,"h":"9ab5c390fad11d19","z":12256},
@@ -353,9 +353,9 @@
  {"p":"js/shop/skin-bausatz.js","g":7826,"h":"cb2e5701d3db8a3f","z":18492},
  {"p":"js/shop/skins.js","g":10241,"h":"d66b6a077af3287e","z":27834},
  {"p":"js/shop/skin-halloween.js","g":8267,"h":"cde40bda3256385d","z":19186},
- {"p":"js/shop/artikel.js","g":5643,"h":"a891353f3c0adedd","z":11723},
+ {"p":"js/shop/artikel.js","g":5690,"h":"27cad27b5a1d7cf9","z":11812},
  {"p":"js/shop/shop.js","g":5323,"h":"53dfa36c24a5aef3","z":11528},
- {"p":"js/entwickler/shop-werkstatt.js","g":5891,"h":"4ae9dd9e3b3c5344","z":13562,"e":1},
+ {"p":"js/entwickler/shop-werkstatt.js","g":5906,"h":"2ee6dd9d6879f2dd","z":13602,"e":1},
  {"p":"js/menue/was-ist-neu.js","g":2832,"h":"51a7d86adf2364f0","z":5490},
  {"p":"js/kern/losspielen.js","g":216,"h":"459ea16c22764a36","z":259}
 ]
