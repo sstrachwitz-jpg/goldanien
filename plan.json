@@ -40,7 +40,7 @@
  {"p":"sprachen/fr.txt","g":97432,"h":"2eeb27b9e50c1009","z":287004}
 ],
 "start": [
- {"p":"js/start/ladeanzeige.js","g":5594,"h":"9ab5c390fad11d19","z":12256},
+ {"p":"js/start/ladeanzeige.js","g":5894,"h":"d728fed4df5f10fd","z":12911},
  {"p":"js/start/sprache.js","g":3773,"h":"5b81ac596cc70c05","z":8246}
 ],
 "bibliothek": [
@@ -50,7 +50,7 @@
  {"p":"js/kern/matrix-tempo.js","g":495,"h":"1e0b86134042d495","z":832},
  {"p":"js/kern/start.js","g":858,"h":"5f0ff442adbb60de","z":1500},
  {"p":"js/kern/spieldaten.js","g":820,"h":"5635400fee976fa0","z":1423},
- {"p":"js/kern/spieltag-und-welten.js","g":2228,"h":"38551ce4a3515017","z":4200},
+ {"p":"js/kern/spieltag-und-welten.js","g":2246,"h":"3dac19daafb6e1a7","z":4236},
  {"p":"js/geld/bauten.js","g":3863,"h":"6f13c64a7166bd83","z":11450},
  {"p":"js/kern/rechnen.js","g":1084,"h":"06621b61abf17b7c","z":1724},
  {"p":"js/kern/welt-auf.js","g":218,"h":"7cf8d2641f69dc96","z":235},
@@ -357,7 +357,7 @@
  {"p":"js/shop/skin-halloween.js","g":8399,"h":"a456b45f5d7dc77b","z":19426},
  {"p":"js/shop/skin-ritter.js","g":12594,"h":"36c60505445f762b","z":30132},
  {"p":"js/shop/hintergrund.js","g":7677,"h":"c7ed54d2d78af7ac","z":20222},
- {"p":"js/shop/artikel.js","g":8077,"h":"87c41cd72f311bee","z":16926},
+ {"p":"js/shop/artikel.js","g":8087,"h":"689291f445610ec2","z":16944},
  {"p":"js/shop/shop.js","g":7474,"h":"9723c7e5b4753e34","z":16464},
  {"p":"js/entwickler/diamanten-codes.js","g":302,"h":"5e630cae9d2b4f0f","z":360,"e":1},
  {"p":"js/entwickler/shop-werkstatt.js","g":9403,"h":"540d2def0a8674a8","z":23709,"e":1},
