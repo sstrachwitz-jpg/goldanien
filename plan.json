@@ -1,6 +1,6 @@
 {
 "spiel_name": "GOLDORIA",
-"version": "2026-12-28r",
+"version": "2026-12-28r2",
 "schloss": {"n":1000000,"s":"iu2Vlw1Bv8Dz4q7/YClHAg==","e":"bKCknEoRRnrjQZcf4+H+uH1l82VLLylq7yD9P82iHwSZh1YwI1UxnZY+2t9pSy3vRvRA4ZTImeRbWo7z"},
 "shop": 0,
 "kopf": [
@@ -13,7 +13,7 @@
  {"p":"css/steuerung.css","g":563,"h":"664b063170acb766","z":1230},
  {"p":"css/fenster.css","g":2296,"h":"55e10ac2c29d0274","z":7907},
  {"p":"css/hauptmenue.css","g":3195,"h":"272d19181ac23b46","z":10878},
- {"p":"css/shop.css","g":3187,"h":"42280d87280390a6","z":10504},
+ {"p":"css/shop.css","g":3253,"h":"c3ac4b3c0a52132a","z":10812},
  {"p":"css/karte-und-zeitung.css","g":1717,"h":"0acdd7701a857e95","z":5128},
  {"p":"css/meldungen.css","g":819,"h":"b96db7cc4baa2140","z":1937}
 ],
@@ -35,9 +35,9 @@
  {"p":"schriften/nunito.woff2","g":39152,"h":"20fc9b6fc618e7c3"}
 ],
 "sprachen": [
- {"p":"sprachen/de.txt","g":95597,"h":"ebc664ae59355963","z":267383},
- {"p":"sprachen/en.txt","g":90922,"h":"578bb895e79e1512","z":252755},
- {"p":"sprachen/fr.txt","g":97432,"h":"2eeb27b9e50c1009","z":287004}
+ {"p":"sprachen/de.txt","g":95599,"h":"d19a53449ce04876","z":267400},
+ {"p":"sprachen/en.txt","g":90930,"h":"2188ed14595c1021","z":252774},
+ {"p":"sprachen/fr.txt","g":97435,"h":"5086112795b446c5","z":287009}
 ],
 "start": [
  {"p":"js/start/ladeanzeige.js","g":5894,"h":"d728fed4df5f10fd","z":12911},
@@ -50,7 +50,7 @@
  {"p":"js/kern/matrix-tempo.js","g":495,"h":"1e0b86134042d495","z":832},
  {"p":"js/kern/start.js","g":858,"h":"5f0ff442adbb60de","z":1500},
  {"p":"js/kern/spieldaten.js","g":820,"h":"5635400fee976fa0","z":1423},
- {"p":"js/kern/spieltag-und-welten.js","g":2246,"h":"3dac19daafb6e1a7","z":4236},
+ {"p":"js/kern/spieltag-und-welten.js","g":2247,"h":"1f6db6ca752e35f1","z":4237},
  {"p":"js/geld/bauten.js","g":3863,"h":"6f13c64a7166bd83","z":11450},
  {"p":"js/kern/rechnen.js","g":1084,"h":"06621b61abf17b7c","z":1724},
  {"p":"js/kern/welt-auf.js","g":218,"h":"7cf8d2641f69dc96","z":235},
@@ -360,7 +360,7 @@
  {"p":"js/shop/artikel.js","g":8087,"h":"689291f445610ec2","z":16944},
  {"p":"js/shop/shop.js","g":7474,"h":"9723c7e5b4753e34","z":16464},
  {"p":"js/entwickler/diamanten-codes.js","g":302,"h":"5e630cae9d2b4f0f","z":360,"e":1},
- {"p":"js/entwickler/shop-werkstatt.js","g":9403,"h":"540d2def0a8674a8","z":23709,"e":1},
+ {"p":"js/entwickler/shop-werkstatt.js","g":9803,"h":"143bde14dd0a6937","z":24579,"e":1},
  {"p":"js/menue/was-ist-neu.js","g":3090,"h":"159175a030695d28","z":6087},
  {"p":"js/kern/losspielen.js","g":241,"h":"abec5bd9a5d3a520","z":294}
 ]
