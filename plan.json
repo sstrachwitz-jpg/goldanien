@@ -21,7 +21,7 @@
 "seite": [
  {"p":"seite/anzeige.html","g":1158,"h":"f0620dcda1e5c082","z":2760},
  {"p":"seite/steuerung.html","g":274,"h":"1f0c96b2afafa55c","z":663},
- {"p":"seite/hauptmenue.html","g":3068,"h":"f53bb1769dcf2f73","z":9625},
+ {"p":"seite/hauptmenue.html","g":3078,"h":"f005f5f06df8ced3","z":9669},
  {"p":"seite/stadtplan.html","g":391,"h":"e8bdcbe0a3073c0e","z":755},
  {"p":"seite/zeitung.html","g":71,"h":"7f04e467d8b655f9","z":54},
  {"p":"seite/fenster.html","g":225,"h":"f76c8aae1261a69e","z":438}
@@ -37,8 +37,8 @@
 ],
 "sprachen": [
  {"p":"sprachen/de.txt","g":109967,"h":"8315e9884c06f8ae","z":304308},
- {"p":"sprachen/en.txt","g":104584,"h":"3eb34b053147c2b5","z":288219},
- {"p":"sprachen/fr.txt","g":111993,"h":"fdbad0980297fcd5","z":326843}
+ {"p":"sprachen/en.txt","g":104584,"h":"dcb70ac8e3ae0f77","z":288216},
+ {"p":"sprachen/fr.txt","g":111991,"h":"eab7ca8ba09d1156","z":326837}
 ],
 "start": [
  {"p":"js/start/ladeanzeige.js","g":5894,"h":"d728fed4df5f10fd","z":12911},
