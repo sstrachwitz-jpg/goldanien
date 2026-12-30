@@ -12,6 +12,7 @@ css/steuerung.css
 css/fenster.css
 css/hauptmenue.css
 css/shop.css
+css/garderobe.css
 css/karte-und-zeitung.css
 css/meldungen.css
 
@@ -70,6 +71,7 @@ js/stadt/vorlagen-und-flaggen.js
 js/wohnen/haus-bausatz.js
 js/wohnen/stadthaeuser.js
 js/stadt/wahrzeichen.js
+js/stadt/wellenturm.js
 js/stadt/haeuserbloecke.js
 js/stadt/zentralpark.js
 js/politik/regierungsviertel-innenstadt.js
@@ -81,6 +83,7 @@ js/fussball/spielfelder.js
 js/grafik/zusammenfassen.js
 js/bahn/bahnhof-und-gleise.js
 js/bahn/haltestellen.js
+js/laender/bruecken.js
 js/laender/see-und-bruecke.js
 js/stadt/neue-mitte.js
 js/politik/regierungsviertel.js
@@ -108,6 +111,7 @@ js/innenraeume/laeden.js
 js/innenraeume/mall.js
 js/innenraeume/freizeit-innen.js
 js/innenraeume/hallen.js
+js/innenraeume/boersensaal.js
 js/stadt/rathaus-und-ministerien-fassaden.js
 js/stadt/tankstelle.js
 js/militaer/panzer.js
@@ -166,6 +170,8 @@ js/fussball/kader-und-transfers.js
 js/spieler/kronjuwelen.js
 js/laender/silberland-grundlagen.js
 js/luftfahrt/flughafen-gebaeude.js
+js/luftfahrt/flughafen-ausbau.js
+js/luftfahrt/flughafen-betrieb.js
 js/militaer/militaer.js
 js/spieler/jobs.js
 js/fussball/zuschauer.js
@@ -190,6 +196,8 @@ js/wasser/faehre.js
 js/wasser/see-ufer.js
 js/karte/navigation.js
 js/fussball/freundschaftsspiele.js
+js/zeitung/texte.js
+js/zeitung/tagesthemen.js
 js/zeitung/kurier.js
 js/kern/kamera.js
 js/fussball/spieltag.js
@@ -359,6 +367,7 @@ js/shop/skin-ritter.js
 js/shop/hintergrund.js
 js/shop/artikel.js
 js/shop/shop.js
+js/shop/garderobe.js
 js/entwickler/diamanten-codes.js
 js/entwickler/shop-werkstatt.js
 js/menue/was-ist-neu.js
