@@ -211,6 +211,10 @@ js/luftfahrt/hubschrauber.js
 js/karte/luftnavigation.js
 js/bahn/zug-fahren.js
 js/spieler/schichten.js
+js/berufe/regeln.js
+js/berufe/kleidung.js
+js/berufe/lokfuehrer.js
+js/berufe/polizist.js
 js/menue/knoepfe.js
 js/politik/ministerien.js
 js/spieler/profil.js
