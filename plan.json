@@ -1,6 +1,6 @@
 {
 "spiel_name": "GOLDORIA",
-"version": "2026-12-28s",
+"version": "2026-12-28s2",
 "schloss": {"n":1000000,"s":"iu2Vlw1Bv8Dz4q7/YClHAg==","e":"bKCknEoRRnrjQZcf4+H+uH1l82VLLylq7yD9P82iHwSZh1YwI1UxnZY+2t9pSy3vRvRA4ZTImeRbWo7z"},
 "shop": 1,
 "kopf": [
@@ -51,7 +51,7 @@
  {"p":"js/kern/matrix-tempo.js","g":495,"h":"1e0b86134042d495","z":832},
  {"p":"js/kern/start.js","g":858,"h":"5f0ff442adbb60de","z":1500},
  {"p":"js/kern/spieldaten.js","g":914,"h":"92e74813f1dfcf54","z":1579},
- {"p":"js/kern/spieltag-und-welten.js","g":2435,"h":"519b587893f37ce6","z":4590},
+ {"p":"js/kern/spieltag-und-welten.js","g":2436,"h":"e79a12a6204f4cb9","z":4591},
  {"p":"js/geld/bauten.js","g":3876,"h":"3207f56afcdd6b46","z":11487},
  {"p":"js/kern/rechnen.js","g":1084,"h":"06621b61abf17b7c","z":1724},
  {"p":"js/kern/welt-auf.js","g":218,"h":"7cf8d2641f69dc96","z":235},
@@ -173,7 +173,7 @@
  {"p":"js/luftfahrt/flughafen-ausbau.js","g":9117,"h":"482e7ba41a62a778","z":21992},
  {"p":"js/luftfahrt/flughafen-betrieb.js","g":2639,"h":"321ba590abc1dc9a","z":5035},
  {"p":"js/militaer/militaer.js","g":4389,"h":"3135da1b8b959040","z":9490},
- {"p":"js/spieler/jobs.js","g":4096,"h":"06b92aefd5022930","z":8670},
+ {"p":"js/spieler/jobs.js","g":4126,"h":"40bbe94ecd9b6bdd","z":8721},
  {"p":"js/fussball/zuschauer.js","g":4027,"h":"ba37cbdb1bca6d19","z":9109},
  {"p":"js/politik/staatsfinanzen.js","g":2880,"h":"102a417f51180465","z":6475},
  {"p":"js/spieler/muenzen-und-auftraege.js","g":846,"h":"a14b374cb9a30087","z":1761},
