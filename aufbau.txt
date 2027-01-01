@@ -219,6 +219,8 @@ js/berufe/drinnen.js
 js/berufe/pflege.js
 js/berufe/kellner.js
 js/berufe/verkaeufer.js
+js/berufe/taxizentrale.js
+js/berufe/taxifahrer.js
 js/menue/knoepfe.js
 js/politik/ministerien.js
 js/spieler/profil.js
