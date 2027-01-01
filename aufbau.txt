@@ -215,6 +215,10 @@ js/berufe/regeln.js
 js/berufe/kleidung.js
 js/berufe/lokfuehrer.js
 js/berufe/polizist.js
+js/berufe/drinnen.js
+js/berufe/pflege.js
+js/berufe/kellner.js
+js/berufe/verkaeufer.js
 js/menue/knoepfe.js
 js/politik/ministerien.js
 js/spieler/profil.js
