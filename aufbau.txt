@@ -207,6 +207,7 @@ js/fussball/superstars.js
 js/fussball/parkplatz-und-fans.js
 js/fussball/stadion-baumodus.js
 js/fahrzeuge/zweiraeder.js
+js/fahrzeuge/radfahren.js
 js/luftfahrt/hubschrauber.js
 js/karte/luftnavigation.js
 js/bahn/zug-fahren.js
@@ -221,6 +222,8 @@ js/berufe/kellner.js
 js/berufe/verkaeufer.js
 js/berufe/taxizentrale.js
 js/berufe/taxifahrer.js
+js/berufe/feuerwehr.js
+js/berufe/platzwart.js
 js/menue/knoepfe.js
 js/politik/ministerien.js
 js/spieler/profil.js
@@ -331,6 +334,7 @@ js/weltraum/mondbohrer.js
 js/waffen/ziehen-und-wegstecken.js
 js/polizei/luftverfolgung.js
 js/natur/jahreszeiten.js
+js/rettung/einsatzwagen.js
 js/rettung/rettungsdienst.js
 js/motorsport/strecken.js
 js/motorsport/teams-und-meisterschaft.js
